@@ -1,0 +1,6 @@
+{
+  "name": "Penalaran Umum Gacor Mister Jonas 3",
+  "description": "Aplikasi web latihan dan try out SNBT 2027 Penalaran Umum lengkap dengan 30 soal HOTS terverifikasi, stimulus grafik & tabel interaktif, narator dwibahasa ID/EN, pembahasan mendalam, serta estimasi skor IRT 2PL (200–800).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
